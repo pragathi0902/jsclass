@@ -1,0 +1,25 @@
+<html>
+	<body>
+		<p id="demo"></p>
+		<script>
+			class sbi{
+				constructor(name,account,branch,type)
+				{
+					this.name = name;
+					this.account = account;
+					this.branch = branch;
+					this.type = type;
+					
+				}
+			}
+			const sbi1 = new sbi("Rahul Sharma",123456789012,"Andheri","Savings Account");
+			const sbi2 = new sbi("Priya Nair",987654321045,"T. Nagar","Current Account");
+			const sbi3 = new sbi("Sneha Reddy",556677889900,"Banjara Hills","Fixed Deposit Account");
+			document.getElementById("demo").innerHTML = sbi1.name + "<br>" + sbi1.account + "<br>" + sbi1.branch +"<br>" + sbi1.type + "<br>" + "<br>" +
+			sbi2.name + "<br>" + sbi2.account + "<br>" + sbi2.branch +"<br>" + sbi2.type + "<br>" + "<br>" +sbi3.name + "<br>" + sbi3.account + "<br>" + sbi3.branch +"<br>" + sbi3.type;
+		</script>
+	
+	
+	</body>
+
+</html>
